@@ -1,0 +1,91 @@
+body {
+    background-color: #e9ecef;
+    font-family: Arial, sans-serif;
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    color: #1b263b;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Tarjeta formulario */
+.w3-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #1b263b;
+}
+
+/* Inputs */
+input {
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #1b263b !important;
+    color: white !important;
+}
+
+/* Hover botón */
+button:hover {
+    background-color: #415a77 !important;
+}
+
+/* Tabla */
+table {
+    margin-top: 20px;
+    background-color: white;
+}
+
+/* Encabezados tabla */
+th {
+    text-align: center;
+    background-color: #1b263b;
+    color: white;
+}
+
+/* Celdas */
+td {
+    text-align: center;
+    color: #343a40;
+}
+
+/* Panel resultados */
+.w3-panel {
+    max-width: 500px;
+    margin: auto;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #dfe7ef;
+}
+
+/* Subtotal e IVA */
+#subtotal,
+#iva,
+#descuento {
+    color: #343a40;
+}
+
+/* Total final */
+#total {
+    font-weight: bold;
+    color: #0b6e4f;
+}

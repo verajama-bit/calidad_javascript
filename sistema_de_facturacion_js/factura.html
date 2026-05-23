@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Facturación</title>
+
+    <!-- importacion de la librería W3CSS -->
+    <link rel="stylesheet"
+    href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- coneccion con el CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="w3-container">
+
+    <!-- Título de la factura -->
+    <h2 class="w3-center">
+        Sistema de Facturación
+    </h2>
+
+    <!-- Formulario -->
+    <div class="w3-card w3-padding">
+
+        <!-- Producto -->
+        <label for="txtProducto">
+            Producto
+        </label>
+
+        <input
+        class="w3-input w3-border"
+        type="text"
+        id="txtProducto"
+        placeholder="Ingrese el producto">
+
+        <!-- Cantidad -->
+        <label for="txtCantidad">
+            Cantidad
+        </label>
+
+        <input
+        class="w3-input w3-border"
+        type="number"
+        id="txtCantidad"
+        placeholder="Ingrese cantidad">
+
+        <!-- Precio -->
+        <label for="txtPrecio">
+            Precio
+        </label>
+
+        <input
+        class="w3-input w3-border"
+        type="number"
+        id="txtPrecio"
+        step="0.01"
+        placeholder="0.00">
+
+        <!-- Botón -->
+        <button
+        class="w3-button w3-margin-top"
+        id="btnAgregar">
+
+            Agregar Producto
+
+        </button>
+
+    </div>
+
+    <br>
+
+    <!-- informacion en la tabla -->
+    <table class="w3-table-all">
+
+        <thead>
+
+            <tr>
+
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio</th>
+                <th>Total</th>
+
+            </tr>
+
+        </thead>
+
+        <!-- Productos -->
+        <tbody id="tablaProductos">
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <!-- Resultados -->
+    <div class="w3-panel">
+
+        <h3 id="subtotal">
+            Subtotal: $0.00
+        </h3>
+
+        <h3 id="descuento">
+            Descuento: $0.00
+        </h3>
+
+        <h3 id="iva">
+            IVA: $0.00
+        </h3>
+
+        <h2 id="total">
+            Total: $0.00
+        </h2>
+
+    </div>
+
+    <!-- comunicacion con la logica -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
